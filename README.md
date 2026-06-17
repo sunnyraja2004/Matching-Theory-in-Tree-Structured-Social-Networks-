@@ -127,31 +127,6 @@ Implemented and evaluated:
 
 ---
 
-## Repository Structure
-
-```text
-├── src/
-│   ├── yrmh_igyt.py
-│   ├── simulations.py
-│   ├── pareto_improvements.py
-│   ├── sibling_swap.py
-│   ├── swn.py
-│   └── leave_share.py
-│
-├── notebooks/
-│   ├── simulation_results.ipynb
-│   └── visualization.ipynb
-│
-├── figures/
-│   ├── pair_efficiency.png
-│   ├── pareto_gain.png
-│   └── violation_analysis.png
-│
-└── README.md
-```
-
----
-
 ## Results
 
 Key empirical findings include:
